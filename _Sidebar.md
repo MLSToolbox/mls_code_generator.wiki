@@ -1,6 +1,6 @@
 1. [[Home]]
-1. [[Usage]]
-1. [[Extension]] 
+1. [How to use](Usage)
+1. [How to extend](Extension)
 1. Demos
     1. [[Generating pipeline code]]
     1. [[Tool extension]]
