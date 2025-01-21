@@ -1,4 +1,4 @@
-* [[Home]]
+* [Home](MLS Code Generator)
 * [How to use](Usage)
 * [How to extend](Extension)
 * Demos
