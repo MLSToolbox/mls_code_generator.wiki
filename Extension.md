@@ -1,4 +1,3 @@
-# Extending the Code Generator
 The Code Generator uses a defined model to generate code. The nodes that are available for the user to put on the client are available on the [MLS Code Generator Config](https://github.com/MLS-Toobox/mls_code_generator_config) repository. The nodes specified have all the necessary data to generate code that is implemented inside the [MLS Library](https://github.com/MLS-Toobox/mls_lib), which has the functionality of the node.
 
 Let's go through the fields that define a node:
