@@ -1,7 +1,8 @@
 This tool generates machine learning pipelines defining them using a graph-based editor. Once you open the tool, the canvas for creating the graph is shown.
 
-![mls_code_generator](https://raw.githubusercontent.com/MLS-Toobox/mls_toolbox/main/media/00_home_panel.png)
-
+<p align="center" width="100%">
+   <img src="https://raw.githubusercontent.com/MLS-Toobox/mls_toolbox/main/media/00_home_panel.png" alt="MLS Code Generator editor" width="75%">
+</p>
 
 The editor is made of panels. The main view, where the graph shows up, has a side menu on the left with different utilities and a side panel on the right that opens when a node is selected.
 
@@ -13,23 +14,27 @@ Some nodes may have ports of different colors, connections between the nodes can
 
 The color of the ports indicates what type of data is flowing through the pipeline and connections can only be made between ports of the same type or ports of a generic type.
 
-![MLS code generator connection](https://raw.githubusercontent.com/MLS-Toobox/mls_toolbox/main/media/01_connections.png)
-
+<p align="center" width="100%">
+   <img src="https://raw.githubusercontent.com/MLS-Toobox/mls_toolbox/main/media/01_connections.png" alt="MLS code generator connection" height="250">
+</p>
 
 To add steps inside a stage, click on it so the side panel on the right shows up, and then click on the "Edit Step" button that should be at the bottom.
 
-![MLS code generator_stage edit](https://raw.githubusercontent.com/MLS-Toobox/mls_toolbox/main/media/02_stage_edit.png)
-
+<p align="center" width="100%">
+   <img src="https://raw.githubusercontent.com/MLS-Toobox/mls_toolbox/main/media/02_stage_edit.png" alt="MLS code generator_stage edit" height="300">
+</p>
 
 Now you're inside the stage, which can be confirmed as the name appearing on the upper left changed to the name of the stage. The button that is next to it allows you to return to the main editor.
 
-
-![MLS code generator in stage](https://raw.githubusercontent.com/MLS-Toobox/mls_toolbox/main/media/03_in_stage.png)
-
+<p align="center" width="100%">
+   <img src="https://raw.githubusercontent.com/MLS-Toobox/mls_toolbox/main/media/03_in_stage.png" alt="MLS code generator in stage" height="300">
+</p>
 
 You can also see that the `Add stage` button has changed into an `Add` button with an arrow pointing down. By clicking on the arrow, a menu with the available steps shows, and you can configure your step with them. Use the Input and Output nodes of the `Step Management` section to define the inputs and outputs of the stage so it can be connected to other ones.
 
-![MLS code generator in stage](https://raw.githubusercontent.com/MLS-Toobox/mls_toolbox/main/media/04_add_node.png)
+<p align="center" width="100%">
+   <img src="https://raw.githubusercontent.com/MLS-Toobox/mls_toolbox/main/media/04_add_node.png" alt="MLS code generator in stage" height="300">
+</p>
 
 The properties of the nodes can be edited on the side panel.
 
