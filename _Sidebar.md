@@ -1,6 +1,6 @@
 * [[Home]]
 * [How to install](Installation)
-* [How to use](Usage)
+* [How to use](How-to-Use)
 * [How to extend](Extension)
 * Demos
     * [[Generating pipeline code]]
