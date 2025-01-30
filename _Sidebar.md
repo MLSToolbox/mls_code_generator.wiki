@@ -4,5 +4,5 @@
 * Demos
     * [[Generating pipeline code]]
     * [[Tool extension]]
-* [[Installation]]
+* [How to extend](Installation)
 * [MLS Toolbox Wiki](https://github.com/MLS-Toolbox/.github/wiki)
