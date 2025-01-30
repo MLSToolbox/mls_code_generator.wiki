@@ -1,0 +1,1 @@
+If you need to use the MSLToolbox Code Generator integrated in the MLSToolbox, you need to follow the intruction available in the MSLToolbox Documentation ([Installation page](https://github.com/MLS-Toolbox/.github/wiki/Installation))
