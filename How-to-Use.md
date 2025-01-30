@@ -1,14 +1,15 @@
-This tool generates machine learning pipelines defining them using a graph-based editor. Once you open the tool, the canvas for creating the graph is shown.
+The MLSToolbox Code Generator tool allows data scientists to define ML pipelines using a graph-based editor. The canvas for creating the graph representing an ML pipeline is shown in the next figure.
 
 <p align="center" width="100%">
    <img src="https://raw.githubusercontent.com/MLS-Toobox/mls_toolbox/main/media/00_home_panel.png" alt="MLS Code Generator editor" width="75%">
 </p>
+Figure 1: The main editor view
 
 The editor is made of panels. The main view, where the graph shows up, has a side menu on the left with different utilities and a side panel on the right that opens when a node is selected.
 
-## The main editor
+## The main editor view
 
-Here, using the button on the top left corner, stages can be added. The stages contain different pipeline steps and can be edited by clicking on them using the right-side panel. All the nodes of the editor can be dragged around, copied (`ctrl + c`), pasted (`ctr+v`), and deleted (`ctrl+supr`). At the bottom left corner, are tools for moving around the editor and arranging nodes.
+Using the button on the top left corner (see previous figure), stages can be added. The stages contain different pipeline steps and can be edited by clicking on them using the right-side panel. All the nodes of the editor can be dragged around, copied (`ctrl + c`), pasted (`ctr+v`), and deleted (`ctrl+supr`). At the bottom left corner, are tools for moving around the editor and arranging nodes.
 
 Some nodes may have ports of different colors, connections between the nodes can be created by dragging from an output port (the ones on the right of the node) to an input port (the ones on the left of the node). To delete a connection drag from the right part of the connection into the canvas. 
 
