@@ -3,7 +3,7 @@ The MLSToolbox Code Generator tool allows data scientists to define ML pipelines
 <p align="center" width="100%">
    <img src="https://raw.githubusercontent.com/MLS-Toobox/mls_toolbox/main/media/00_home_panel.png" alt="MLS Code Generator editor" width="75%">
 </p>
-Figure 1: The main editor view
+`Figure 1: The main editor view`
 
 The editor is made of panels. The main view, where the graph shows up, has a side menu on the left with different utilities and a side panel on the right that opens when a node is selected.
 
