@@ -4,6 +4,6 @@
 * [How to extend](Extension)
 * Demos
     * [[Generating pipeline code]]
-    * [[Real case]]
+    * [[Big Mart Sales Prediction]]
     * [[Tool extension]]
 * [MLS Toolbox Wiki](https://github.com/MLS-Toolbox/.github/wiki)
