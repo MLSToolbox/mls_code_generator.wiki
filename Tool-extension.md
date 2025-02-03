@@ -2,7 +2,7 @@ The MLS Code Generator is designed to be extendable. The typical extension that 
 
 We use an example that needs the new node named IrisDatasetLoader that corresponds to a Data Collection node. This new task allows you to add a new node to your pipelines, which provides the data and target for the [Iris Dataset](https://scikit-learn.org/stable/auto_examples/datasets/plot_iris_dataset.html#sphx-glr-auto-examples-datasets-plot-iris-dataset-py). 
 
-For the tool to add the option for the new node, in the [MLS Code Generator Config](https://github.com/MLS-Toobox/mls_code_generator_config), a new node needs to be specified:
+For the tool to add the option for the new node, in the [MLS Code Generator Config](https://github.com/MLSToobox/mls_code_generator_config), a new node needs to be specified:
 ```json
 {           
     "node" : "IrisDatasetLoader",
@@ -68,6 +68,6 @@ It is important to update the `__init__.py` of the data_collection folder so the
 from . iris_dataset_loader import IrisDatasetLoader
 ```
 
-Now that the [MLS Library](https://github.com/MLS-Toobox/mls_lib) is extended, the code generator can use this class for its pipelines.
+Now that the [MLS Library](https://github.com/MLSToobox/mls_lib) is extended, the code generator can use this class for its pipelines.
 
-All this code can be found in the branches `new_feature_demo` of the [MLS Library](https://github.com/MLS-Toobox/mls_lib) and [MLS Code Generator Config](https://github.com/MLS-Toobox/mls_code_generator_config) repositories.
+All this code can be found in the branches `new_feature_demo` of the [MLS Library](https://github.com/MLSToobox/mls_lib) and [MLS Code Generator Config](https://github.com/MLSToobox/mls_code_generator_config) repositories.
