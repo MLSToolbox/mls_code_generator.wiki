@@ -8,7 +8,7 @@ MLSToolbox Code Generator is a user-friendly, extensible, and comprehensive tool
 
 The MLSToolbox Code Generator tool comprises a set of repositories that split the different components and functionalities.
 
-| Repository | Description |
+| Component| Description |
 | ---| ----------- |
 | [mls_toolbox_client](https://github.com/MLS-Toobox/mls_toolbox_client) | An Angular-based component for displaying a node-based editor to define ML pipelines |
 | [mls_toolbox_server](https://github.com/MLS-Toobox/mls_toolbox_server) | A Flask-based component for redirecting the mls_toolbox_client requests to the services provided by the mls_code_generator |
