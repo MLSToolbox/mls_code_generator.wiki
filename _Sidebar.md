@@ -4,6 +4,6 @@
 * [How to extend](Extension)
 * Demos
     * [[Diabetes prediction]]
-    * [[Big Mart Sales Prediction]]
+    * [[Big Mart Sales prediction]]
     * [[Tool extension]]
 * [MLS Toolbox Wiki](https://github.com/MLS-Toolbox/.github/wiki)
