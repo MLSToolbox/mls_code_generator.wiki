@@ -68,6 +68,6 @@ It is important to update the `__init__.py` of the data_collection folder so the
 from . iris_dataset_loader import IrisDatasetLoader
 ```
 
-Now that the [MLS Library](https://github.com/MLSToobox/mls_lib) is extended, the code generator can use this class for its pipelines.
+Now that the [MLS Library]((https://github.com/MLSToolbox/mls_lib) is extended, the code generator can use this class for its pipelines.
 
 All this code can be found in the branches `new_feature_demo` of the [MLS Library](https://github.com/MLSToolbox/mls_lib) and [MLS Code Generator Config](https://github.com/MLSToolbox/mls_code_generator_config) repositories.
