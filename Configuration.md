@@ -2,6 +2,7 @@ The Code Generator uses a defined model to generate code that is confifured thro
 
 The nodes defined into the [configuration file](https://github.com/MLS-Toobox/mls_code_generator_config) are are available for the user into the General Editor to be added as tasks into the pipelines. The nodes configured have all the necessary data to generate code inside the [mls_lib].(https://github.com/MLS-Toobox/mls_lib), which has the functionality of the node.
 
+# Editor configuration
 ## Nodes definition
 For each node representing a task in the editor, there are a node in the file [nodes.json](https://github.com/MLSToolbox/mls_code_generator_config/blob/main/nodes.json) in the mls_code_generation_configuration repository
 Let's go through the fields that define a node:
@@ -41,6 +42,13 @@ Let's go through the fields that define a node:
     * `parameter`: The value here is the label of the parameter that has the name of the class as its value.
  
 As an example, here we have the node "Replace Nulls Average" for the "Data Cleaning stage".
+
+<p align="center" width="100%">
+   <img src="https://github.com/MLSToolbox/.github/blob/main/media/mls_code_generator/mls_code_generator_replace_nulls.png" alt="Replace Nulls Average task" width="50%">
+</p>
+
+With the following configuration:
+
 ```json
 { 
     "node" : "Replace Nulls Average",
@@ -69,13 +77,13 @@ As an example, here we have the node "Replace Nulls Average" for the "Data Clean
      } 
 }
 ```
+## Sockets and Options
 
-## Sockets
 From the definition of the nodes, it can be easily understood that new datatypes that require new sockets can be expanded on the `sockets.json` file of the configuration.
 
 The values for the `options` and `options_of_options` types of parameters can be extended by modifying the `options.json` file.
 
-## New code implementation
+# Code for the Code Generation
 For each node in the configuration file, a class is implemented into the [mls_lib](https://github.com/MLS-Toobox/mls_lib) repository. The class must be located in the folder defined as `KEY` in the `dependencies` property and the name of the class must be the value for the property `value` for that `KEY`
 
 ```json
