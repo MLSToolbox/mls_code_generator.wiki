@@ -1,10 +1,19 @@
-The MLS Code Generator is designed to be extendable. The typical extension that is done is the addition of new tasks, that are represented as new type of nodes in the editor. This page contains the details to extend the editor and the code generation with new nodes. 
+The MLSToolbox Code Generator is designed to be extendable. The typical extension that is done is the addition of new tasks, that are represented as new type of nodes in the editor. This page contains the details to extend the editor and the code generation with new nodes. 
 
-We use an example that needs the new node named IrisDatasetLoader that corresponds to a Data Collection node. This new task allows you to add a new node to your pipelines, which provides the data and target for the [Iris Dataset](https://scikit-learn.org/stable/auto_examples/datasets/plot_iris_dataset.html#sphx-glr-auto-examples-datasets-plot-iris-dataset-py). 
+We use an example that needs the new node named **IrisDatasetLoader** that corresponds to the Data Collection stage. This new task allows you to add a new node to your pipelines, which collects the data and target for the [Iris Dataset](https://scikit-learn.org/stable/auto_examples/datasets/plot_iris_dataset.html#sphx-glr-auto-examples-datasets-plot-iris-dataset-py). 
 
-For the tool to add the option for the new node, in the [MLS Code Generator Config](https://github.com/MLSToolbox/mls_code_generator_config), a new node needs to be specified:
+To extend the tool, the needed changes are:
+* Updating a configuration file
+* Implementing a new class
+
+After all these changes, the task can be used in the editor and the defined code is used for the code generation.
+
+## Updating a Configuration File
+The tool needs a new entry in the JSON configuration named [nodes.json](https://github.com/MLSToolbox/mls_code_generator_config/blob/main/nodes.json) and located into the repository [mls_code_generator_config](https://github.com/MLSToolbox/mls_code_generator_config), specifying the necessary metadata for the new task. This ensures that the tool recognizes the task and integrates it seamlessly into the editor.
+
+To specify a new node, the following properties:
 ```json
-{           
+{ 
     "node" : "IrisDatasetLoader",
     "category" : "Data Collection",
     "info" : {
@@ -30,9 +39,28 @@ For the tool to add the option for the new node, in the [MLS Code Generator Conf
     }
 }
 ```
-Here, the value for `"node"` provides the task's name, the `category` specifies in which group the node will be added, `info` provides some information about what the node does. `params` doesn't provide any extra information but a description is always helpful so the user can annotate any details about the node, no ports for `inputs` are required and the `outputs` are the data and labels, all of the type `DataFrame`. Then it is important to specify in the `dependencies` where the class that executes this task is and in `origin` the name of the class. The new node will appear in the MLS Toolbox Client.
+Where:
+* `"node"` provides the task's name
+* `category` specifies in which stage the node will be added
+* `info` provides a description about the purpose of the node
+* `params` provide details about the node
+* `inputs` defines the ports expected as inputs (in this example there are no inputs)
+* `outputs` defines the ports for the task outputs. For each port needs:
+    * `port_label` for the name
+    * `port_type` for the type of data (for this example both `DataFrame`)
+* `dependencies` to define where the name of the class with the code to be generated, there is an item named as the `stage folder` with
+    * `origin` always with value "custom"
+    * `value` for the name of the class
+* `external dependencies` 
+* `origin`
+    * `custom`for the name of the class
 
-Finally, the mls_lib needs to be extended to implement the class executing the task. As written in the configuration, this class is added to the data_collection folder:
+With all this information, a new option will apperar on the General Editor menu "Add" used to add tasks, the new option will appear on the correponding category.
+
+## Implementing a New Class
+To define a new type of task, a subclass that inherits from Task must be implemented in the [mls_lib](https://github.com/MLSToolbox/mls_lib) repository. This class must implement the execute() method, this method encapsulates the logic required to perform the desired operation. 
+
+This new task should be placed in the corresponding folder, in this example this class is added to the data_collection folder:
 ```python
 """ IRIS DATASET LOADER """
 from mls_lib.orchestration.task import Task
@@ -68,6 +96,6 @@ It is important to update the `__init__.py` of the data_collection folder so the
 from . iris_dataset_loader import IrisDatasetLoader
 ```
 
-After all this changes, the [MLS Library](https://github.com/MLSToolbox/mls_lib) is extended, the code generator can use this class for its pipelines.
+## Source files with this example
 
-All this code can be found in the branches `new_feature_demo` of the [MLS Library](https://github.com/MLSToolbox/mls_lib) and [MLS Code Generator Config](https://github.com/MLSToolbox/mls_code_generator_config) repositories.
+The source code used in this example can be found in the branch `new_feature_demo` of the [mls_lib](https://github.com/MLSToolbox/mls_lib) and [mls_code_generator_config](https://github.com/MLSToolbox/mls_code_generator_config) repositories.
