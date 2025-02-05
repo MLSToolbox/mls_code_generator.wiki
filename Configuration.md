@@ -1,7 +1,8 @@
 The Code Generator uses a defined model to generate code that is confifured through a JSON file, for each node the corresponding code is implemented as part of the mls_lib library.
 
-. The nodes that are available for the user to put on the client are available on the [mls_code_generation_configuration](https://github.com/MLS-Toobox/mls_code_generator_config) repository. The nodes specified have all the necessary data to generate code that is implemented inside the [mls_lib](https://github.com/MLS-Toobox/mls_lib), which has the functionality of the node.
+The nodes defined into the [configuration file](https://github.com/MLS-Toobox/mls_code_generator_config) are are available for the user into the General Editor to be added as tasks into the pipelines. The nodes configured have all the necessary data to generate code inside the [mls_lib].(https://github.com/MLS-Toobox/mls_lib), which has the functionality of the node.
 
+## Nodes definition
 For each node representing a task in the editor, there are a node in the file [nodes.json](https://github.com/MLSToolbox/mls_code_generator_config/blob/main/nodes.json) in the mls_code_generation_configuration repository
 Let's go through the fields that define a node:
 * `node`: Defines the display name of the node on the client.
@@ -27,7 +28,7 @@ Let's go through the fields that define a node:
     * `port_label`: Label of the socket in the interface.
     * `port_value`: Name of the argument in the implementation of the node that uses the value of this output.
     * `port_type`: Type of the socket, defined in the `sockets.json`. It should refer to the type of data that is moving through the port.
-* `dependencies`: Dictionary used for the code generator to know what module of MLS Lib to import this node from and other needed codes:
+* `dependencies`: Dictionary used for the code generator to know what module of mls_lib to import this node from and other needed codes:
     * **KEY**: Defines the module this node implementation is in.
     * **VALUE**:
         * `origin`: Values can be `custom` or `parameter`
@@ -39,8 +40,49 @@ Let's go through the fields that define a node:
     * **OR**
     * `parameter`: The value here is the label of the parameter that has the name of the class as its value.
  
-After adding any new nodes to the configuration. Code can be generated with this configuration and therefore its implementation must be added as a new step inside the MLS Lib.
+As an example, here we have the node "Replace Nulls Average" for the "Data Cleaning stage".
+```json
+{ 
+    "node" : "Replace Nulls Average",
+    "category": "Data Cleaning",
+    "info": {
+        "title": "Replace null values with the average of the column"
+     },
+     "params": [
+        {"param_label": "description", "param_type": "description", "show": true},
+        {"param_label": "column", "param_type": "string", "show": false}
+     ],
+     "inputs": [
+         {"port_label": "data_in", "port_type": "DataFrame" }
+     ],
+     "outputs": [
+         {"port_label": "out", "port_type": "DataFrame" }
+     ],
+     "dependencies": {
+         "data_cleaning" : {
+             "origin": "custom",
+             "value": "ReplaceNullAverage"
+         }
+     },
+     "origin": {
+         "custom": "ReplaceNullAverage"
+     } 
+}
+```
 
+## Sockets
 From the definition of the nodes, it can be easily understood that new datatypes that require new sockets can be expanded on the `sockets.json` file of the configuration.
 
 The values for the `options` and `options_of_options` types of parameters can be extended by modifying the `options.json` file.
+
+## New code implementation
+For each node in the configuration file, a class is implemented into the [mls_lib](https://github.com/MLS-Toobox/mls_lib) repository. The class must be located in the folder defined as `KEY` in the `dependencies` property and the name of the class must be the value for the property `value` for that `KEY`
+
+```json
+"dependencies": {
+    "data_cleaning" : {
+        "origin": "custom",
+        "value": "ReplaceNullAverage"
+    }
+} 
+```
