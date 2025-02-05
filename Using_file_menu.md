@@ -1,6 +1,6 @@
 File menu is accessible on the first icon on the panel. This menu contains three kinds of options:
 * Creating a new pipeline (two first options): the tool provides two options to start creating a pipeline. 
-* Load and save pipelines(two options in the middle): these options are meant to read and save the JSON files representing the pipeline.
+* Load and save pipelines (two options in the middle): options to read and save the JSON files representing the pipeline.
 * Generating code (last option): this option generated the Python code corresponding to the pipeline defined in the general editor area.
 
 <p align="center" width="100%">
