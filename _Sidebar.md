@@ -5,7 +5,6 @@
     * [New pipeline](Using_new_pipeline)
     * [Defining pipeline](Using_edit_pipeline)
     * [Model explorer](Using_model_explorer)
-Creating a pipeline
 * [How to extend](Extension)
 * Demos
     * [[Diabetes prediction]]
