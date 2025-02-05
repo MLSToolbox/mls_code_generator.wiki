@@ -45,7 +45,7 @@ Let's go through the fields that define a node:
 As an example, here we have the node "Replace Nulls Average" for the "Data Cleaning stage".
 
 <p align="center" width="100%">
-   <img src="https://github.com/MLSToolbox/.github/blob/main/media/mls_code_generator/mls_code_generator_replace_nulls.png" alt="Replace Nulls Average task" width="75%">
+   <img src="https://github.com/MLSToolbox/.github/blob/main/media/mls_code_generator/mls_code_generator_replace_nulls.png" alt="Replace Nulls Average task" width="80%">
 </p>
 
 With the following configuration:
@@ -172,7 +172,7 @@ For each node in the configuration file, a class is implemented into the [mls_li
 The corresponding Python source code is at [mls_lib/data_cleaning/replace_null_average.py](https://github.com/MLSToolbox/mls_lib/blob/main/mls_lib/data_cleaning/replace_null_average.py)
 
 <p align="center" width="100%">
-   <img src="https://github.com/MLSToolbox/.github/blob/main/media/mls_lib/mls_lib_replace_null.png" alt="Replace Nulls Average task" width="100%">
+   <img src="https://github.com/MLSToolbox/.github/blob/main/media/mls_lib/mls_lib_replace_null.png" alt="Replace Nulls Average task" width="80%">
 </p>
 
 
