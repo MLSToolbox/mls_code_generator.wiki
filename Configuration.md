@@ -1,10 +1,11 @@
-The Code Generator uses a defined model to generate code that is confifured through a JSON file, for each node the corresponding code is implemented as part of the mls_lib library.
-
-The nodes defined into the [configuration file](https://github.com/MLS-Toobox/mls_code_generator_config) are are available for the user into the General Editor to be added as tasks into the pipelines. The nodes configured have all the necessary data to generate code inside the [mls_lib].(https://github.com/MLS-Toobox/mls_lib), which has the functionality of the node.
+The Code Generator uses a defined model to generate code that is confifured through a JSON files, for each node the corresponding Python source code is implemented as part of the mls_lib library.
 
 # Editor configuration
+The information needed for the nodes is defined in several configuration files in the [mls_code_generator_config](https://github.com/MLS-Toobox/mls_code_generator_config) repository. The configured nodes are available for the user into the General Editor to be added as tasks into the pipelines. 
+
 ## Nodes definition
-For each node representing a task in the editor, there are a node in the file [nodes.json](https://github.com/MLSToolbox/mls_code_generator_config/blob/main/nodes.json) in the mls_code_generation_configuration repository
+For each node representing a task in the editor, there are a node in the file [nodes.json](https://github.com/MLSToolbox/mls_code_generator_config/blob/main/nodes.json).
+
 Let's go through the fields that define a node:
 * `node`: Defines the display name of the node on the client.
 * `info.title`: Brief description of the functionality of the node.
@@ -79,7 +80,23 @@ With the following configuration:
 ```
 ## Sockets and Options
 
-From the definition of the nodes, it can be easily understood that new datatypes that require new sockets can be expanded on the `sockets.json` file of the configuration.
+Sockets are the elements to define input and outputs for the nodes, there are different types of sockets depending on the type of data they are representing. The configuration of the sockets is defined into the file [sockets.json](https://github.com/MLSToolbox/mls_code_generator_config/blob/main/sockets.json).
+
+For each data type, the following colors need to be configured: 
+* `background-color` and `border-color` for the colors in the General Editor area.
+* `background-color:hover" and `border-color:hover" for the colors when the mouse move over it.
+With the following configuration:
+
+For the "Replace Nulls Average" example, all the sockets (`port_type`) are "DataFrames", configured as:
+
+```json
+"DataFrame" : {
+    "background-color" : "palegreen",
+    "border-color" : "darkolivegreen",
+    "background-color:hover" : "palegreen",
+    "border-color:hover" : "green"
+}
+```
 
 The values for the `options` and `options_of_options` types of parameters can be extended by modifying the `options.json` file.
 
