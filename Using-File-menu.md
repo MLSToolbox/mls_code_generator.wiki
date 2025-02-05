@@ -1,5 +1,5 @@
 <p align="center" width="100%">
-   <img src="https://github.com/MLSToolbox/.github/blob/main/media/mls_code_generator/mls_code_generator_file_menu.png" alt="File menu" width="200">
+   <img src="https://github.com/MLSToolbox/.github/blob/main/media/mls_code_generator/mls_code_file_menu.png" alt="File menu" width="200">
 </p>
 
 File menu is accessible on the first icon on the panel. This menu contains three kinds of options:
