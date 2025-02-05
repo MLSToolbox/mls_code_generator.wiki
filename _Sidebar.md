@@ -1,10 +1,10 @@
 * [[Home]]
 * [How to install](Installation)
 * [How to use](How-to-Use)
-    * [Main screen](Using_main page)
-    * [File menu](Using_file menu)
-    * [Defining pipeline](Using_edit pipeline)
-    * [Model explorer](Using_model explorer)
+    * [Main screen](Using Main page)
+    * [File menu](Using File menu)
+    * [Defining pipeline](Using Edit pipeline)
+    * [Model explorer](Using Model explorer)
 * [How to extend](Extension)
 * Demos
     * [[Diabetes prediction]]
