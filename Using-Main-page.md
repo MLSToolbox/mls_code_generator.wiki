@@ -1,5 +1,5 @@
 <p align="center" width="100%">
-   <img src="https://github.com/MLSToolbox/.github/blob/main/media/mls_code_generator/mls_code_generartor_main.png" alt="Main page" width="75%">
+   <img src="https://github.com/MLSToolbox/.github/blob/main/media/mls_code_generator/mls_code_generator_main.png" alt="Main page" width="75%">
 </p>
 
 MLSToolbox Code Generator main page that is divided into three panels:
