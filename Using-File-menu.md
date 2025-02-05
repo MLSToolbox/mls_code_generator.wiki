@@ -2,7 +2,7 @@
    <img src="https://github.com/MLSToolbox/.github/blob/main/media/mls_code_generator/mls_code_file_menu.png" alt="File menu" width="200">
 </p>
 
-File menu is accessible on the first icon on the panel. This menu contains three kinds of options:
+File menu is accessible on the first icon on the menu panel. This menu contains three kinds of options:
 * Creating a new pipeline (two first options): options to start creating a pipeline. 
 * Load and save pipelines (two options in the middle): options to read and save the JSON files representing the pipeline.
 * Generating code (last option): this option generated the Python code corresponding to the pipeline defined in the general editor area.
