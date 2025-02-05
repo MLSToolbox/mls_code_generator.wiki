@@ -5,7 +5,7 @@ For this problem, the organizers provide two files, one used for training and th
 
 # The pipeline
 <p align="center" width="100%">
-   <img src="https://github.com/MLSToolbox/mls_pipeline_examples/blob/main/big_mart_sales_prediction/media/00_main.png" alt="Main editor" width="75%">
+   <img src="https://github.com/MLSToolbox/mls_pipeline_examples/blob/main/big_mart_sales_prediction/media/00_main.png" alt="Main editor" width="100%">
 </p>
 
 The pipeline is composed of 7 stages:
