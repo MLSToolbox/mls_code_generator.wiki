@@ -7,7 +7,7 @@ Model explorer is accessible on the second icon on the menu panel. It allows to 
 The user can navigate though the model explorer, and the selected element on the model explorer will be shown on the General Editor area. For example, in the following image, the used has selected the task "SVM train" in the "Model Train" stage, on the Details panel there is the attributes to configure the selected trainning algorithm.
 
 <p align="center" width="100%">
-   <img src="https://github.com/MLSToolbox/.github/blob/main/media/mls_code_generator/mls_code_generator_model_explorer_expanded.png" alt="Model explorer expanded" width="50%">
+   <img src="https://github.com/MLSToolbox/.github/blob/main/media/mls_code_generator/mls1111_code_generator_model_explorer_expanded.png" alt="Model explorer expanded" width="50%">
 </p>
 
 
