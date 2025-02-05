@@ -1,5 +1,8 @@
-The Code Generator uses a defined model to generate code. The nodes that are available for the user to put on the client are available on the [MLS Code Generator Config](https://github.com/MLS-Toobox/mls_code_generator_config) repository. The nodes specified have all the necessary data to generate code that is implemented inside the [MLS Library](https://github.com/MLS-Toobox/mls_lib), which has the functionality of the node.
+The Code Generator uses a defined model to generate code that is confifured through a JSON file, for each node the corresponding code is implemented as part of the mls_lib library.
 
+. The nodes that are available for the user to put on the client are available on the [mls_code_generation_configuration](https://github.com/MLS-Toobox/mls_code_generator_config) repository. The nodes specified have all the necessary data to generate code that is implemented inside the [mls_lib](https://github.com/MLS-Toobox/mls_lib), which has the functionality of the node.
+
+For each node representing a task in the editor, there are a node in the file [nodes.json](https://github.com/MLSToolbox/mls_code_generator_config/blob/main/nodes.json) in the mls_code_generation_configuration repository
 Let's go through the fields that define a node:
 * `node`: Defines the display name of the node on the client.
 * `info.title`: Brief description of the functionality of the node.
