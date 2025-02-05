@@ -5,7 +5,7 @@ The dataset is composed of 442 samples and 11 columns. The first 10 columns prov
 
 # The pipeline
 <p align="center" width="100%">
-   <img src="https://github.com/MLSToolbox/mls_pipeline_examples/blob/main/diabetes_prediction/media/00_main.png" alt="Main editor" width="75%">
+   <img src="https://github.com/MLSToolbox/mls_pipeline_examples/blob/main/diabetes_prediction/media/00_main.png" alt="Main editor" width="100%">
 </p>
 
 The pipeline is composed of the following stages:
