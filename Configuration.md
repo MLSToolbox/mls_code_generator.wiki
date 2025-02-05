@@ -44,7 +44,7 @@ Let's go through the fields that define a node:
 As an example, here we have the node "Replace Nulls Average" for the "Data Cleaning stage".
 
 <p align="center" width="100%">
-   <img src="https://github.com/MLSToolbox/.github/blob/main/media/mls_code_generator/mls_code_generator_replace_nulls.png" alt="Replace Nulls Average task" width="50%">
+   <img src="https://github.com/MLSToolbox/.github/blob/main/media/mls_code_generator/mls_code_generator_replace_nulls.png" alt="Replace Nulls Average task" width="75%">
 </p>
 
 With the following configuration:
