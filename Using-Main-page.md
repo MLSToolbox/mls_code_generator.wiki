@@ -9,3 +9,4 @@ MLSToolbox Code Generator main page that is divided into three panels:
 * General editor (in the middle). This is the area where the user can add stages and tasks (as boxes), defining the data flow through stages and tasks inputs (at the left of the box) and outputs (on the right of the box) ports (small circles).
 * Details panel (on the right). When one element is selected on the canvas, this panel includes the details related to the selected element and some actions (edit, delete).
 
+The button **Home** on the header returns to the [MSLToolbox main page](https://github.com/MLSToolbox/.github/wiki@quickstart).
