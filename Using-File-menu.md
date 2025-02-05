@@ -9,7 +9,7 @@ File menu is accessible on the first icon on the panel. This menu contains three
 
 ## Creating a new pipeline
 * New Empty Pipeline: this option is for creating the pipeline from scratch. 
-* New Empty Pipeline: this option allows to create a pipeline froma a template. The pipeline from the template will be loaded into the General Editor area.
+* New Empty Pipeline: this option allows to create a pipeline from a a template. The pipeline from the template will be loaded into the General Editor area.
 
 <p align="center" width="100%">
    <img src="https://github.com/MLSToolbox/.github/blob/main/media/mls_code_generator/mls_code_generator_templates.png" alt="Pipeline Templates" width="50%">
