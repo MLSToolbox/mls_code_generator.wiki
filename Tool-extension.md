@@ -11,7 +11,7 @@ After all these changes, the task can be used in the editor and the defined code
 ## Updating a Configuration File
 The tool needs a new entry in the JSON configuration named [nodes.json](https://github.com/MLSToolbox/mls_code_generator_config/blob/main/nodes.json) and located into the repository [mls_code_generator_config](https://github.com/MLSToolbox/mls_code_generator_config), specifying the necessary metadata for the new task. This ensures that the tool recognizes the task and integrates it seamlessly into the editor.
 
-To specify a new node, the following properties:
+The new node is configured with the following properties:
 ```json
 { 
     "node" : "IrisDatasetLoader",
