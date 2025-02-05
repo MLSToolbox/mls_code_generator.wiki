@@ -83,7 +83,7 @@ From the definition of the nodes, it can be easily understood that new datatypes
 
 The values for the `options` and `options_of_options` types of parameters can be extended by modifying the `options.json` file.
 
-# Code for the Code Generation
+# Python Code for the Code Generation
 For each node in the configuration file, a class is implemented into the [mls_lib](https://github.com/MLS-Toobox/mls_lib) repository. The class must be located in the folder defined as `KEY` in the `dependencies` property and the name of the class must be the value for the property `value` for that `KEY`
 
 ```json
