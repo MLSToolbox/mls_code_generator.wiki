@@ -78,7 +78,65 @@ With the following configuration:
      } 
 }
 ```
-## Sockets and Options
+
+## Options
+
+Some of the node configuration is parametrised, i.e., needs to define some options in the attribute `params`. These options are defined into the file [options.json](https://github.com/MLSToolbox/mls_code_generator_config/blob/main/options.json). This file contains two lists `options` for simple parameters and `option_of_options` for complex parameters.
+
+Options attibutes are **OPTION** that defines the name that identifies the option, and **VALUE** that defines the list of possible values for that option. For options_of_options the attributes are `label`, `value`, and `items`.
+
+The following piece of the configuration file defines:
+* "options": posible values for the `socket_type` (port_type` in nodes.json) and `parameter_type`(`param_type` in nodes.json).
+* "options_of_options": the possible values for the complex parameter `model_type`(`port_type` : "Model" in nodes.json)
+
+```json
+{
+    "options" : {
+        "socket_type" : [
+            "Any",
+            "DataFrame",
+            "Model",
+            "Result",
+            "Object",
+            "Encoder",
+            "Scaler"
+        ],
+        "parameter_type" : [
+            "Number",
+            "String"
+        ]
+    },
+    "option_of_options":
+    {
+        "model_type":
+        [
+            {
+                "label" : "Linear Models",
+                "value": "Linear Models",
+                "items": [
+                    {"label":"Linear Regression", "value" :"LinearRegression"},
+                    {"label":"Logistic Regression", "value" :"LogisticRegression"},
+                    {"label":"Ridge Regression", "value" :"RidgeRegression"},
+                    {"label":"Lasso Regression", "value" :"LassoRegression"},
+                    {"label":"Elastic Net", "value" :"ElasticNet"}
+                ]
+            },
+            {
+                "label" : "Tree Models",
+                "value": "Tree Models",
+                "items": [
+                    {"label":"Decision Tree", "value":"DecisionTree"},
+                    {"label":"Random Forest", "value":"RandomForest"},
+                    {"label":"Gradient Boosting", "value":"GradientBoosting"},
+                    {"label":"AdaBoost", "value":"AdaBoost"}
+                ]
+            }
+        ]
+    }
+}
+```
+
+## Sockets
 
 Sockets are the elements to define input and outputs for the nodes, there are different types of sockets depending on the type of data they are representing. The configuration of the sockets is defined into the file [sockets.json](https://github.com/MLSToolbox/mls_code_generator_config/blob/main/sockets.json).
 
