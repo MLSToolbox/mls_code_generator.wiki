@@ -5,8 +5,7 @@
     * [File menu](Using-File-menu)
     * [Defining pipeline](Using-Edit-pipeline)
     * [Model explorer](Using-Model-explorer)
-* [How to configure](Configuration)
-* [How to extend](Extension)
+* [How to configure and extend](Configuration)
 * Demos
     * [[Diabetes prediction]]
     * [[Big Mart Sales prediction]]
