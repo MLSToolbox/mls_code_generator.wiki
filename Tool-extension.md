@@ -3,8 +3,8 @@ The MLSToolbox Code Generator is designed to be extendable. The typical extensio
 We use an example that needs the new node named **IrisDatasetLoader** that corresponds to the Data Collection stage. This new task allows you to add a new node to your pipelines, which collects the data and target for the [Iris Dataset](https://scikit-learn.org/stable/auto_examples/datasets/plot_iris_dataset.html#sphx-glr-auto-examples-datasets-plot-iris-dataset-py). 
 
 To extend the tool, the needed changes are:
-* Updating a configuration file
-* Implementing a new class
+* Updating a configuration file to add a new node
+* Implementing the source code for a new class
 
 After all these changes, the task can be used in the editor and the defined code is used for the code generation.
 
