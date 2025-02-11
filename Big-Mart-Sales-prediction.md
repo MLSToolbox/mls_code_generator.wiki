@@ -16,7 +16,7 @@ The pipeline is composed of 7 stages:
 * *Model Evaluation*: the accuracy of the model is assessed using the test dataset
 * *Deployment*: the model is used to perform a prediction with the submission dataset and the result is stored into a CSV.
 
-The model file and a detailed description of the pipeline are on the [mls_pipeline examples](https://github.com/MLSToolbox/mls_pipeline_examples/tree/main/big_mart_sales_prediction) repository.
+All the information required to reproduce the Big Mart Sales prediction example and the generated code of the ML pipeline can be found on the [mls_pipeline examples](https://github.com/MLSToolbox/mls_pipeline_examples/tree/main/big_mart_sales_prediction) repository.
 
 # The results
-After playing with different parameters, to model obtained an accuracy of 61% while maintaining a train percentage of 70% of the dataset. The submission to the hackathon got a score of **1 153**, placing it in the 1 500 place of the 50 000 submissions.
+After experimentation with different parameters, the model produced obtained an accuracy of 61% using a percentage of 70% of the dataset for training the model. The submission to the hackathon got a score of **1 153**, placing it in the 1 500 place of the 50 000 submissions.
