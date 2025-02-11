@@ -1,7 +1,7 @@
-This page contains an example of using the editor to generate code for a pipeline to provide a solution for a prediction in one of the toy datasets that SciKit Learn provides. The selected dataset for this example is the [Diabetes dataset](https://www4.stat.ncsu.edu/~boos/var.select/diabetes.html)
+This page contains an example of using the MLSToolbox Code Generator tool for graphically defining an ML pipeline and generating the corresponding Python code. The defined ML pipeline aims to train a model for diabetes prediction using the SVM-supervised machine learning algorithm from the scikit-learn library. The selected dataset for this example is the [Diabetes dataset](https://www4.stat.ncsu.edu/~boos/var.select/diabetes.html).
 
 # Dataset information
-The dataset is composed of 442 samples and 11 columns. The first 10 columns provide information about the patient, and the final one shows the expected progression of the diabetes in one year. 
+The dataset is composed of 442 samples and 11 columns. The first variables describe patient characteristics (age, sex, body mass index, average blood pressure, and six blood serum measurements), while the last variable represents the expected progression of diabetes over one year. 
 
 # The pipeline
 <p align="center" width="100%">
@@ -9,13 +9,13 @@ The dataset is composed of 442 samples and 11 columns. The first 10 columns prov
 </p>
 
 The pipeline is composed of the following stages:
-* `Data Collection`: gets the raw data from a file
-* `Feature Engineering`: splits the columns into the features used to train and the truth or target values and performs some transformations on the data to facilitate the training
-* `Model Training`: splits the intro train and test subsets and trains the model
-* `Model Evaluation`:gives an accuracy metric for our model
+* `Data Collection`: gets the diabetes data from the diabetes dataset
+* `Feature Engineering`: splits the columns into the features used to train and the truth or target values. Data cleaning is not required.
+* `Model Training`: splits the features data into features_train and features_test data and truth data into truth_train and truth_test data. Then, features_train and truth_train data are used to train the model and features_test, truth_test data and diabetes_model are provided as output to be used in the next stage.
+* `Model Evaluation`: calculates the accuracy metric of the diabetes_model, making predictions using the features_test, truth_test and the diabetes_model.
 
-The model file used in this pipeline and the generated code can be found on the [pipeline examples](https://github.com/MLSToolbox/mls_pipeline_examples/tree/main/diabetes_prediction) repository.
+All the information required to reproduce the diabetes example and the generated code of the ML pipeline can be found on the [pipeline examples](https://github.com/MLSToolbox/mls_pipeline_examples/tree/main/diabetes_prediction) repository.
 
 # The results
 
-By tweaking some of the parameters, this pipeline can obtain an accuracy of almost 60% while maintaining a train percentage of 70% of the dataset.
+By tweaking some of the parameters, the ML pipeline for the diabetes example produce a diabetes model with an accuracy of almost 60% using a percentage of 70% of the dataset for training the model.
