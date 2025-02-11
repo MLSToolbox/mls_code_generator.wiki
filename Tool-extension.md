@@ -1,12 +1,12 @@
-The MLSToolbox Code Generator is designed to be extendable. The typical extension that is done is the addition of new tasks, that are represented as new type of nodes in the editor. This page contains the details to extend the editor and the code generation with new nodes. 
+The MLSToolbox Code Generator is designed to be extendable. The typical extension that is done is the addition of new tasks, that are represented as new type of nodes in the editor. This page contains the details to extend the editor and the code generator component with new nodes. 
 
-We use an example that needs the new node named **IrisDatasetLoader** that corresponds to the Data Collection stage. This new task allows you to add a new node to your pipelines, which collects the data and target for the [Iris Dataset](https://scikit-learn.org/stable/auto_examples/datasets/plot_iris_dataset.html#sphx-glr-auto-examples-datasets-plot-iris-dataset-py). 
+We use an example that needs the new node named **IrisDatasetLoader** that corresponds to the Data Collection stage. This new task allows data scientists to add a new node to their pipelines, which collects the data and target for the [Iris Dataset](https://scikit-learn.org/stable/auto_examples/datasets/plot_iris_dataset.html#sphx-glr-auto-examples-datasets-plot-iris-dataset-py). 
 
 To extend the tool, the needed changes are:
-* Updating a configuration file to add a new node
-* Implementing the source code for a new class
+* Updating a JSON configuration file to add the definition of the new node
+* Implementing the source code for a new class as subclass of the Task class (defined in the mls_library)
 
-After all these changes, the task can be used in the editor and the defined code is used for the code generation.
+After all these changes, the task can be used in the editor when defining the data collection stage of an ML pipeline and the generated code for that pipeline will contain the code corresponding to the task defined.
 
 ## Updating a Configuration File
 The tool needs a new entry in the JSON configuration named [nodes.json](https://github.com/MLSToolbox/mls_code_generator_config/blob/main/nodes.json) and located into the repository [mls_code_generator_config](https://github.com/MLSToolbox/mls_code_generator_config), specifying the necessary metadata for the new task. This ensures that the tool recognizes the task and integrates it seamlessly into the editor.
