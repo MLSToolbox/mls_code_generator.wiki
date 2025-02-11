@@ -1,10 +1,10 @@
-The Code Generator uses a defined model to generate code that is confifured through a JSON files, for each node the corresponding Python source code is implemented as part of the mls_lib library.
+The MLSToolbox Code Generator uses a defined model that allows to customize/configure the graphical editor and the nodes, representing the steps of the ML pipelines, that are provided by the editor. This model is configured through several JSON files. 
 
 # Editor configuration
-The information needed for the nodes is defined in several configuration files in the [mls_code_generator_config](https://github.com/MLS-Toobox/mls_code_generator_config) repository. The configured nodes are available for the user into the General Editor to be added as tasks into the pipelines. 
+The information required for the nodes is defined in several configuration files in the [mls_code_generator_config](https://github.com/MLS-Toobox/mls_code_generator_config) repository. 
 
-## Nodes definition
-For each node representing a task in the editor, there are a node in the file [nodes.json](https://github.com/MLSToolbox/mls_code_generator_config/blob/main/nodes.json).
+## Nodes definition 
+For each node representing a task in the editor, there are a node definition in the file [nodes.json](https://github.com/MLSToolbox/mls_code_generator_config/blob/main/nodes.json).
 
 Let's go through the fields that define a node:
 * `node`: Defines the display name of the node on the client.
