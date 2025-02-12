@@ -3,7 +3,7 @@
 MLSToolbox Code Generator is a user-friendly, extensible, and comprehensive tool designed to support data scientists in automating the creation of high-quality ML pipelines based on the application of the core software engineering design principles (cohesion, coupling and object-oriented SOLID principles).
 
 <p align="center" width="100%">
-   <img src="https://github.com/MLSToolbox/.github/blob/main/media/mls_code_generator/mls_code_generator_architecture.png" alt="MLSToolbox Code Generator architecture" width="60%">
+   <img src="https://github.com/MLSToolbox/.github/blob/main/media/mls_code_generator/mls_code_generator_architecture.png" alt="MLSToolbox Code Generator architecture" width="500">
 </p>
 
 ## Components
