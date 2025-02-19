@@ -1,7 +1,7 @@
 The MLSToolbox Code Generator tool allows data scientists to define ML pipelines, from templates or using its graph-based editor. Pipelines are represented as graphs, stages and tasks are represented by nodes and the data flowing between different stages and between different tasks are represented by connections lines. The general editor area with a graph representing an ML pipeline is shown in the next figure.
 
 <p align="center" width="100%">
-   <img src="https://raw.githubusercontent.com/MLS-Toobox/mls_toolbox/main/media/00_home_panel.png" alt="MLS Code Generator editor" width="75%">
+   <img src="https://raw.githubusercontent.com/MLS-Toobox/mls_toolbox/main/media/00_home_panel.png" alt="MLS Code Generator editor" width="100%">
 </p>
 
 ## Definning Stages
