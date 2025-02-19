@@ -1,7 +1,6 @@
 * [[Home]]
 * [How to install](Installation)
-* [How to use](How-to-Use)
-    * [Main screen](Using-Main-page)
+* [How to use](Using)
     * [File menu](Using-File-menu)
     * [Defining pipeline](Using-Edit-pipeline)
     * [Model explorer](Using-Model-explorer)
