@@ -2,7 +2,7 @@
    <img src="https://github.com/MLSToolbox/.github/blob/main/media/mls_code_generator/mls_code_generator_main.png" alt="Main page" width="100%">
 </p>
 
-MLSToolbox Code Generator main page that is divided into three panels:
+MLSToolbox Code Generator main page is divided into three panels:
 * Menu panel (on the left), this panel appears and hides clicking on buttons `>>` and `<<` respectively at the top of the left panel. This panel contains the following options:
     * File menu includes the options to create a model from scratch or using a template, load and save pipeline, and generate pipeline code.
     * Model Explorer allows to visualise the pipeline in a hierarchical way, similar to how a file system displays folders and subfolders in a directory tree. The user can navigate though the model explorer, and the selected element on the model explorer will be shown on the Canvas. Figure 1 shows the Model Explorer view on the left panel.
