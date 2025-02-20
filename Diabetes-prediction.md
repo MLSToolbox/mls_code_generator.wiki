@@ -18,4 +18,4 @@ All the information required to reproduce the diabetes example and the generated
 
 # The results
 
-By tweaking some of the parameters, the ML pipeline for the diabetes example produce a diabetes model with an accuracy of almost 60% using a percentage of 70% of the dataset for training the model. All the information required to reproduce the diabetes prediction example and the generated code of the ML pipeline can be found on the [mls_pipeline examples](https://github.com/MLSToolbox/mls_pipeline_examples/tree/main/diabetes_prediction) repository.
+By tweaking some of the parameters, the ML pipeline for the diabetes example produce a diabetes model with an accuracy of almost 60% using a percentage of 70% of the dataset for training the model.
