@@ -19,4 +19,8 @@ The pipeline is composed of 7 stages:
 All the information required to reproduce the Big Mart Sales prediction example and the generated code of the ML pipeline can be found on the [mls_pipeline examples](https://github.com/MLSToolbox/mls_pipeline_examples/tree/main/big_mart_sales_prediction) repository.
 
 # The results
-After experimentation with different parameters, the model produced obtained an accuracy of 61% using a percentage of 70% of the dataset for training the model. The submission to the hackathon got a score of **1 153**, placing it in the 1 500 place of the 50 000 submissions.
+During the evaluation the model showed up a 61% accuracy. Once submited our results to the [hackathon](https://www.analyticsvidhya.com/datahack/contest/practice-problem-big-mart-sales-iii) and got a score of **1152.2938**, placing our submission in the 1189 place of the total 52384 participants by the time of the submission (February 18th, 2025).
+
+<p align="center" width="100%">
+   <img src="https://github.com/MLSToolbox/mls_pipeline_examples/blob/main/big_mart_sales_prediction/media/8_submission_results.png" alt="Submission results" width="100%">
+</p>
