@@ -9,6 +9,6 @@
     * [[Diabetes prediction]]
     * [[Big Mart Sales prediction]]
     * [[Tool extension]]
-* Related Wikis
+* * MLSToolbox related Wikis
     * [mls_lib](https://github.com/MLSToolbox/mls_lib/wiki)
     * [MLS Toolbox](https://github.com/MLS-Toolbox/.github/wiki)
