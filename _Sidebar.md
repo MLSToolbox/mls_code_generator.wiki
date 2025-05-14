@@ -6,6 +6,7 @@
     * [Model explorer](Using-Model-explorer)
 * [How to configure and extend](Configuration)
 * Demos
+    * [Some videos](Videos)
     * [[Diabetes prediction]]
     * [[Big Mart Sales prediction]]
     * [[Tool extension]]
