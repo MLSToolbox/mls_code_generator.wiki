@@ -16,6 +16,7 @@ The pipeline is composed of the following stages:
 
 All the information required to reproduce the diabetes example and the generated code of the ML pipeline can be found on the [pipeline examples](https://github.com/MLSToolbox/mls_pipeline_examples/tree/main/diabetes_prediction) repository.
 
-# The results
+# Demo
+This video shows how to use the MLSToolbox Pipeline Code generator to define a pipeline and generate the code to generate the model. More details about the example used in this video are available at [mls_code_generator Wiki](https://github.com/MLSToolbox/mls_code_generator/wiki/Diabetes-prediction).
 
-By tweaking some of the parameters, the ML pipeline for the diabetes example produce a diabetes model with an accuracy of almost 60% using a percentage of 70% of the dataset for training the model.
+https://github.com/user-attachments/assets/5c783523-529b-4cee-a7e6-7fc400e53633
