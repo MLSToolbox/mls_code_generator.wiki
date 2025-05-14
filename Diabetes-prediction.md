@@ -15,8 +15,3 @@ The pipeline is composed of the following stages:
 * `Model Evaluation`: calculates the accuracy metric of the diabetes_model, making predictions using the features_test, truth_test and the diabetes_model.
 
 All the information required to reproduce the diabetes example and the generated code of the ML pipeline can be found on the [pipeline examples](https://github.com/MLSToolbox/mls_pipeline_examples/tree/main/diabetes_prediction) repository.
-
-# Demo
-This video shows how to use the MLSToolbox Pipeline Code generator to define a pipeline and generate the code to generate the model. More details about the example used in this video are available at [mls_code_generator Wiki](https://github.com/MLSToolbox/mls_code_generator/wiki/Diabetes-prediction).
-
-https://github.com/user-attachments/assets/5c783523-529b-4cee-a7e6-7fc400e53633
