@@ -19,4 +19,4 @@ The MLSToolbox Code Generator tool comprises a set of repositories that split th
 | [mls_code_generator_config](https://github.com/MLS-Toolbox/mls_code_generator_config)| A repository containing several extensible JSON files that define the graphical elements of the graphical editor representing the predefined steps of a ML pipeline |
 
 # Documentation
-You can find all the information you need in our [WIKI!](https://github.com/MLSToolbox/mls_code_generator/wiki)).
+You can find all the information you need in our [WIKI!](https://github.com/MLSToolbox/mls_code_generator/wiki).
