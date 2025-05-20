@@ -17,6 +17,3 @@ The MLSToolbox Code Generator tool comprises a set of repositories that split th
 | [mls_code_generator](https://github.com/MLS-Toobox/mls_code_generator) | A Python component for mainly generating Python code for the ML pipelines represented in the editor |
 | [mls_lib](https://github.com/MLS-Toobox/mls_lib) | A Python library containing object classes, used in the generated code, representing the structure and the main concepts required to instantiate any pipeline, its stages and the tasks that these stages perform |
 | [mls_code_generator_config](https://github.com/MLS-Toolbox/mls_code_generator_config)| A repository containing several extensible JSON files that define the graphical elements of the graphical editor representing the predefined steps of a ML pipeline |
-
-# Documentation
-You can find all the information you need in our [WIKI!](https://github.com/MLSToolbox/mls_code_generator/wiki).
