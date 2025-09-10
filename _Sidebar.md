@@ -10,6 +10,7 @@
     * [[Examples of use]]
         * [[Diabetes prediction]]
         * [[Big Mart Sales prediction]]
+        * [[Iris classification]]
     * [[Tool extension]]
 * * MLSToolbox related Wikis
     * [mls_lib](https://github.com/MLSToolbox/mls_lib/wiki)
