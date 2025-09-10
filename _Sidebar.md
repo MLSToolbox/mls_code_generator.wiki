@@ -7,8 +7,9 @@
 * [How to configure and extend](Configuration)
 * Demos
     * [Some videos](Videos)
-    * [[Diabetes prediction]]
-    * [[Big Mart Sales prediction]]
+    * [[Examples]]
+        * [[Diabetes prediction]]
+        * [[Big Mart Sales prediction]]
     * [[Tool extension]]
 * * MLSToolbox related Wikis
     * [mls_lib](https://github.com/MLSToolbox/mls_lib/wiki)
