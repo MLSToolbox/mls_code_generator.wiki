@@ -7,7 +7,7 @@
 * [How to configure and extend](Configuration)
 * Demos
     * [Some videos](Videos)
-    * [[Examples]]
+    * [[Examples of use]]
         * [[Diabetes prediction]]
         * [[Big Mart Sales prediction]]
     * [[Tool extension]]
