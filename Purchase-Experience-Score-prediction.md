@@ -6,7 +6,7 @@ The selected datasets for this example and their structure may be found in the [
 
 # The pipeline
 
-<img width="1153" height="229" alt="image" src="https://github.com/user-attachments/assets/edae1f7d-5387-4d32-99a2-06f294bb415d" /> 
+<img width="1153" alt="image" src="https://github.com/user-attachments/assets/edae1f7d-5387-4d32-99a2-06f294bb415d" /> 
 
 The pipeline is composed of the following stages:
 * `Data Collection`: gets the data of the customers, purchases and review comments about purchase experiences from the olis_data_dataset dataset
