@@ -9,12 +9,12 @@ For this problem, the organizers provide two files, one used for training and th
 </p>
 
 The pipeline is composed of 7 stages:
-* *Data Collection*: data for training, testing and then preparing the submission for the hackthon is loaded.
-* *Data Cleaning*: columns that may have null values are replaced following different strategies. This stage is performed both for the train/test data and the valid/submission data. Note that there are two data cleaning stages, the one with the * is reused as it needs to be performed for both datasets. 
-* *Feature Engineering*: transformations on the data are performed to simplify the data and ensure the model only receives numeric data as inputs, as it can't process categoric data.
-* *Model Train*: data is splitted in train and test datasets and the model is trained
-* *Model Evaluation*: the accuracy of the model is assessed using the test dataset
-* *Deployment*: the model is used to perform a prediction with the submission dataset and the result is stored into a CSV.
+* `Data Collection`: data for training, testing and then preparing the submission for the hackthon is loaded.
+* `Data Cleaning`: columns that may have null values are replaced following different strategies. This stage is performed both for the train/test data and the valid/submission data. Note that there are two data cleaning stages, the one with the * is reused as it needs to be performed for both datasets. 
+* `Feature Engineering`: transformations on the data are performed to simplify the data and ensure the model only receives numeric data as inputs, as it can't process categoric data.
+* `Model Train`: data is splitted in train and test datasets and the model is trained
+* `Model Evaluation`: the accuracy of the model is assessed using the test dataset
+* `Deployment`: the model is used to perform a prediction with the submission dataset and the result is stored into a CSV.
 
 All the information required to reproduce the Big Mart Sales prediction example and the generated code of the ML pipeline can be found on the [mls_pipeline examples](https://github.com/MLSToolbox/mls_pipeline_examples/tree/main/big_mart_sales_prediction) repository.
 
