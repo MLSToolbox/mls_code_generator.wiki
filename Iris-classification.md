@@ -6,7 +6,7 @@ The dataset is composed of 160 samples and 6 columns. The first variables descri
 
 # The pipeline
 
-<img width="992" height="451" alt="image" src="https://github.com/user-attachments/assets/4352a0e6-0f9f-452a-941a-fb358be2d5c4" />
+<img width="992"  alt="image" src="https://github.com/user-attachments/assets/4352a0e6-0f9f-452a-941a-fb358be2d5c4" />
 
 The pipeline is composed of the following stages:
 * `Data Collection`: gets the iris data from the iris dataset
