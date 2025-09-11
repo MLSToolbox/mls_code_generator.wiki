@@ -1,8 +1,8 @@
-Examples of use
-
 We provide some examples to desmostrate the applicability of the tool to different domains, reading data from different data sources, performing several cleanings, using diverse training algorithms, and some evaluation metrics. 
 
-The following table introduces the examples. The first two pipelines has been developed to evaluate the applicability: the diabetes example is using a known toy dataset provided by sklearn module (data read from a csv file); the Big Mart Sales example has been developed to participate in a popular hackathon. The Iris classification and the Purchase score pipelines has been generated to replicate two existing ML pipelines hosted in GitHub.
+# Examples details
+
+The first two pipelines has been developed to evaluate the applicability: the diabetes example is using a known toy dataset provided by sklearn module (data read from a csv file); the Big Mart Sales example has been developed to participate in a popular hackathon. The Iris classification and the Purchase score pipelines has been generated to replicate two existing ML pipelines hosted in GitHub.
 
 | Example | Domain | Cleanings | Training algorithm | Evaluation metrics | URL |
 | ------- | ------ | --------- | ------------------ | ------------------ | ---
@@ -11,6 +11,8 @@ The following table introduces the examples. The first two pipelines has been de
 | Iris classification | Botany | No cleaning |  Random Forest Regression, SVM | Accuracy | [www.github.com/Ernesto905/Zenml-Sentiment-Analysis-Pipeline](https://github.com/Ernesto905/Zenml-Sentiment-Analysis-Pipeline) - training_pipeline.py  |
 | Purchase Experience Score | Sales Reviews | Replace Null by Median or Text | Linear Regression | Accuracy, MSE, MRSE, R2 | [www.github.com/Akurati-Kaustiki/MLOPS-Assignment-Group17](https://github.com/Akurati-Kaustiki/MLOPS-Assignment-Group17) |
 |  |  |  |  |  |
+
+# Evaluation
 
 To evalute the quality of the generated code, we used well-known tools such as [Pylint](https://pypi.org/project/pylint/) and [Radon](https://pypi.org/project/radon/). _Pylint_ provides a **quality score** from 0 to 10, being 0 the worst value and 10 the best code quality evaluation. _Radon_ computes **Cyclomatic complexity (CC)** and **Maintainability index (MI)** metrics. CC measures how many independent paths exist in the code, the more branching logic (e.g., if, for, while, try, etc.), the higher the number, and the harder the code is to understand, test, and maintain. MI is a composite score (from 0 to 100) that estimates how maintainable your code is; the higher the number, the better maintainability. Both metrics complement the quantitative value with a qualitative label from A (the best qualification) to F (the worst). 
 
@@ -30,15 +32,15 @@ The following table provides the quality metrics results for the example impleme
 
 | Example | Tool | PyLint score | Cyclomatic complexity | Maintainability index | 
 | --------| ---- | ------------ | --------------------- | --------------------- | 
-| Diabetes | ZenML | | |   | 
-| Diabetes | ZenML | | |   |
-| Diabetes | ZenML | | |   | 
-| Diabetes | ZenML | | |   | 
-| Big Mart Sales | scikit-learn |  |  |  |  
-| Big Mart Sales | scikit-learn |  |  |  | 
-| Big Mart Sales | scikit-learn |  |  |  |  
-| Big Mart Sales | scikit-learn |  |  |  |  
-| Iris classification | ZenML |  |  |  | 
-| Purchase Experience Score |  | |  | | 
+| Diabetes | Kubeflow | 4,29 | 1 (A) | 74,55 (A) | 
+| Diabetes | ZenML | 7,53| | 1 (A) | 71,35 (A) |
+| Diabetes | scikit-learn | 3,57 | 1 (A) | 88,85 (A)  | 
+| Diabetes | -- | 0,55 | 2 (A) | 81,32 (A) | 
+| Big Mart Sales | Kubeflow  | 0 | 1 (A) | 61,77 (A) |  
+| Big Mart Sales | ZenML  | 5,49 | 2,5 (A) | 63,09 (A) | 
+| Big Mart Sales | scikit-learn | 6,94 | 1,25 (A) | 100 (A) |  
+| Big Mart Sales | -- | 0,55 | 1 (A) | 72,51 (A) |  
+| Iris classification | ZenML | 0 | 1,97 (A) | 97,77 (A) | 
+| Purchase Experience Score | -- | 6,66 | 3 (A)  | 71,90 (A) | 
 | |  | |  |  |  |
 
