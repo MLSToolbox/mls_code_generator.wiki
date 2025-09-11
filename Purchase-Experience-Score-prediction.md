@@ -15,4 +15,4 @@ The pipeline is composed of the following stages:
 * `Model Training`: splits the features and truth into data to train the model and into data for testing the model. Moreover it trains the resulting model using a linear regressor algorithm.
 * `Model Evaluation`: calculates the accuracy, MSE, RMSE and R2 metrics of the trained model.
 
-All the information of the purchase experience score prediction example and the generated code of the ML pipeline can be found on the [pipeline examples](pendent) repository.
+All the information of the purchase experience score prediction example and the generated code of the ML pipeline can be found on the [pipeline examples](https://github.com/MLSToolbox/mls_pipeline_examples/tree/main/purchase_experience_prediction) repository.
