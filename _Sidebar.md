@@ -12,7 +12,7 @@
         * [[Big Mart Sales prediction]]
         * [[Iris classification]]
         * [[Purchase Experience Score prediction]]
-    * [[Tool extension]]
+    * [[Tool extension example]]
 * * MLSToolbox related Wikis
     * [mls_lib](https://github.com/MLSToolbox/mls_lib/wiki)
     * [MLS Toolbox](https://github.com/MLS-Toolbox/.github/wiki)
