@@ -14,4 +14,4 @@ The pipeline is composed of the following stages:
 * `Model Training`: features_train and truth_train data are used to train a model using and the Random Forest Classifier algorithm and the same data is used to train another model using the SVC algorithm.
 * `Model Evaluation`: calculates the accuracy metric of both trained models.
 
-All the information of the Iris classification example and the generated code of the ML pipeline can be found on the [pipeline examples](https://github.com/MLSToolbox/mls_code_generator/wiki/pendent) repository.
+All the information of the Iris classification example and the generated code of the ML pipeline can be found on the [pipeline examples](https://github.com/MLSToolbox/mls_pipeline_examples/tree/main/iris_classification) repository.
