@@ -6,10 +6,10 @@ The first two pipelines has been developed to evaluate the applicability: the di
 
 | Example | Domain | Cleanings | Training algorithm | Evaluation metrics | URL |
 | ------- | ------ | --------- | ------------------ | ------------------ | ---
-| Diabetes | Health | No cleaning | SVM | Accuracy | [www4.stat.ncsu.edu/~boos/var.select/diabetes.html](https://www4.stat.ncsu.edu/~boos/var.select/diabetes.html)
-| Big Mart Sales | Sales prediction| Replace Nulls per average and Mode | Random Forest Regression | Accuracy | [www.analyticsvidhya.com/datahack/contest/practice-problem-big-mart-sales-iii/](https://www.analyticsvidhya.com/datahack/contest/practice-problem-big-mart-sales-iii/) | 
-| Iris classification | Botany | No cleaning |  Random Forest Regression, SVM | Accuracy | [www.github.com/Ernesto905/Zenml-Sentiment-Analysis-Pipeline](https://github.com/Ernesto905/Zenml-Sentiment-Analysis-Pipeline) - training_pipeline.py  |
-| Purchase Experience Score | Sales Reviews | Replace Null by Median or Text | Linear Regression | Accuracy, MSE, MRSE, R2 | [www.github.com/Akurati-Kaustiki/MLOPS-Assignment-Group17](https://github.com/Akurati-Kaustiki/MLOPS-Assignment-Group17) |
+| [Diabetes](https://github.com/MLSToolbox/mls_code_generator/wiki/Diabetes-prediction) | Health | No cleaning | SVM | Accuracy | [www4.stat.ncsu.edu/~boos/var.select/diabetes.html](https://www4.stat.ncsu.edu/~boos/var.select/diabetes.html)
+| [Big Mart Sales](https://github.com/MLSToolbox/mls_code_generator/wiki/Big-Mart-Sales-prediction) | Sales prediction| Replace Nulls per average and Mode | Random Forest Regression | Accuracy | [www.analyticsvidhya.com/datahack/contest/practice-problem-big-mart-sales-iii/](https://www.analyticsvidhya.com/datahack/contest/practice-problem-big-mart-sales-iii/) | 
+| [Iris classification](https://github.com/MLSToolbox/mls_code_generator/wiki/Iris-classification) | Botany | No cleaning |  Random Forest Regression, SVM | Accuracy | [www.github.com/Ernesto905/Zenml-Sentiment-Analysis-Pipeline](https://github.com/Ernesto905/Zenml-Sentiment-Analysis-Pipeline) - training_pipeline.py  |
+| [Purchase Experience Score](https://github.com/MLSToolbox/mls_code_generator/wiki/Purchase-Experience-Score-prediction) | Sales Reviews | Replace Null by Median or Text | Linear Regression | Accuracy, MSE, MRSE, R2 | [www.github.com/Akurati-Kaustiki/MLOPS-Assignment-Group17](https://github.com/Akurati-Kaustiki/MLOPS-Assignment-Group17) |
 |  |  |  |  |  |
 
 # Evaluation
