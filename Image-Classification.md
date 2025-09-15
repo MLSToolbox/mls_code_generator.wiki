@@ -2,7 +2,7 @@ This page contains an example of using the MLSToolbox Code Generator tool for gr
 
 # Dataset information
 
-The dataset used is the [CIFAR-10 dataset] (https://www.cs.toronto.edu/~kriz/cifar.html). It consists of 60,000 32x32 color images in 10 different categories, such as airplanes, cars, birds, cats, and more. Since SVM tends to work better on small-scale datasets, we use a smaller subset of CIFAR-10 for faster training and evaluation. 
+The dataset used is the [CIFAR-10 dataset](https://www.cs.toronto.edu/~kriz/cifar.html). It consists of 60,000 32x32 color images in 10 different categories, such as airplanes, cars, birds, cats, and more. Since SVM tends to work better on small-scale datasets, we use a smaller subset of CIFAR-10 for faster training and evaluation. 
 
 # The pipeline
 
