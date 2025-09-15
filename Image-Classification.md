@@ -6,7 +6,7 @@ The dataset used is the CIFAR-10 dataset. It consists of 60,000 32x32 color imag
 
 # The pipeline
 
-<img width="984" height="391" alt="image" src="https://github.com/user-attachments/assets/c04306bb-be21-43f9-9fbb-0ca8bc6f54d2" /> 
+<img width="1749" height="649" alt="image" src="https://github.com/user-attachments/assets/23c5775c-e675-4eae-93de-6ee5828b4a37" />
 
 The pipeline is composed of the following stages:
 * `Data Collection`: loads the colour images of the CIFAR-10 dataset and their labels.
