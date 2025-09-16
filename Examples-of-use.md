@@ -2,7 +2,7 @@ We provide some examples to desmostrate the applicability of the tool to differe
 
 # Examples details
 
-The first two pipelines has been developed to evaluate the applicability: the diabetes example is using a known toy dataset provided by sklearn module (data read from a csv file); the Big Mart Sales example has been developed to participate in a popular hackathon. The Iris classification and the Purchase score pipelines has been generated to replicate two existing ML pipelines hosted in GitHub.
+The first two pipelines has been developed to evaluate the applicability: the diabetes example is using a known toy dataset provided by sklearn module (data read from a csv file); the Big Mart Sales example has been developed to participate in a popular hackathon. The Iris classification, the Purchase experience score and the image classification pipelines has been generated to replicate two existing ML pipelines hosted in GitHub.
 
 | Example | Domain | Cleanings | Training algorithm | Evaluation metrics | URL |
 | ------- | ------ | --------- | ------------------ | ------------------ | ---
@@ -10,6 +10,7 @@ The first two pipelines has been developed to evaluate the applicability: the di
 | [Big Mart Sales](https://github.com/MLSToolbox/mls_code_generator/wiki/Big-Mart-Sales-prediction) | Sales prediction| Replace Nulls per average and Mode | Random Forest Regression | Accuracy | [www.analyticsvidhya.com/datahack/contest/practice-problem-big-mart-sales-iii/](https://www.analyticsvidhya.com/datahack/contest/practice-problem-big-mart-sales-iii/) | 
 | [Iris classification](https://github.com/MLSToolbox/mls_code_generator/wiki/Iris-classification) | Botany | No cleaning |  Random Forest Regression, SVM | Accuracy | [www.github.com/Ernesto905/Zenml-Sentiment-Analysis-Pipeline](https://github.com/Ernesto905/Zenml-Sentiment-Analysis-Pipeline) - training_pipeline.py  |
 | [Purchase Experience Score](https://github.com/MLSToolbox/mls_code_generator/wiki/Purchase-Experience-Score-prediction) | Sales Reviews | Replace Null by Median or Text | Linear Regression | Accuracy, MSE, MRSE, R2 | [www.github.com/Akurati-Kaustiki/MLOPS-Assignment-Group17](https://github.com/Akurati-Kaustiki/MLOPS-Assignment-Group17) |
+| [Image Classification](https://github.com/MLSToolbox/mls_code_generator/wiki/Image-Classification) | Images | No cleaning | SVM | Confusion matrix, Precision, Recall, F1-score | [[svm-image-classification](https://github.com/ahmdmohamedd/svm-image-classification)](https://github.com/ahmdmohamedd/svm-image-classification/tree/main) |
 |  |  |  |  |  |
 
 # Evaluation
